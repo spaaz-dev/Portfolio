@@ -1,12 +1,13 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Spaaz — Professional Roblox Scripter</title><link rel="stylesheet" href="styles.css">
+<title>Spaaz — Professional Roblox Scripter</title><link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
-</head><body><header class="nav-shell"><div class="container nav">
-<a class="brand" href="index.html"><span class="logo">S</span><span>SPAAZ</span></a>
-<nav class="nav-links">
-<a data-page href="index.html">Home</a>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head><body><a class="skip" href="#main">Skip to content</a><header class="nav-shell"><div class="container nav">
+<a class="brand" href="/"><span class="logo" aria-hidden="true">//</span><span>SPAAZ</span></a>
+<button class="mobile-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+<nav class="nav-links" id="navigation" aria-label="Main">
+<a data-page aria-current="page" href="/">Home</a>
 <a data-page href="about.html">About</a>
 <a data-page href="services.html">Services</a>
 <a data-page href="work.html">Work</a>
@@ -15,29 +16,30 @@
 <a data-page href="contact.html">Contact</a>
 </nav>
 <a class="nav-cta" href="contact.html">Discord @spxxz</a>
-<button class="mobile-toggle">Menu</button>
+
 </div></header>
-<main>
+<main id="main" tabindex="-1">
 <section class="hero">
 <div class="container">
-<span class="eyebrow">&lt;/&gt; Roblox Scripting Expert <span class="dot"></span></span>
-<h1>Spaaz — Professional Roblox Scripter</h1>
-<p>Fast, reliable, and optimized game systems built with clean, scalable code. I help Roblox developers, studios, and clients turn ideas into stable production-ready systems.</p>
-<div class="actions">
-<a class="btn primary" href="contact.html">Message on Discord <span>@spxxz</span></a>
-<a class="btn" href="work.html">View My Work</a>
-</div>
-<div class="trust-row">
-<div class="trust-pill">✓ No scam logs found</div>
-<div class="trust-pill">☆ RoDevs member since 24 Sep 2022</div>
-<div class="trust-pill">⚡ Fast delivery</div>
-<div class="trust-pill">&lt;/&gt; Clean & scalable code</div>
+<div class="hero-layout">
+  <div class="hero-copy">
+    <p class="kicker">Roblox scripter &amp; systems developer</p>
+    <h1>Spaaz<span>.</span></h1>
+    <p class="intro">I build the systems behind the game.</p>
+    <p class="lead">Combat, NPC AI, and gameplay scripting in Luau for Roblox developers and studios.</p>
+    <div class="actions">
+      <a class="btn primary" href="work.html">Explore my work <span aria-hidden="true">↗</span></a>
+      <a class="btn" href="contact.html">Get in touch</a>
+    </div>
+  </div>
+  <div class="scene"><img src="assets/studio-bot.webp" width="900" height="720" alt="An isometric block robot with an amber visor" fetchpriority="high">
+  </div>
 </div>
 <div class="stats">
 <div class="stats-grid">
 <div class="stat"><b>4+</b><span>Years Experience</span></div>
 <div class="stat"><b>250+</b><span>Commissions Completed</span></div>
-<div class="stat"><b>20M+</b><span>Combined Visits</span></div>
+<div class="stat"><b>20M+</b><span>Visits across games I contributed to</span></div>
 <div class="stat"><b>4.78/5</b><span>Overall Rating</span></div>
 <div class="stat"><b>4.67/5</b><span>Speed</span></div>
 <div class="stat"><b>5/5</b><span>Quality</span></div>
@@ -46,6 +48,19 @@
 </div>
 </div>
 </section>
+<section class="section"><div class="container">
+  <div class="section-head"><h2>Selected work<span>.</span></h2><a href="work.html#videos">All videos and Shorts ↗</a></div>
+  <div class="grid cols-2">
+    <button class="film" type="button" data-video="du4hVvND8Jo" aria-haspopup="dialog" aria-label="Play Uplift and Downslam">
+      <img src="assets/uplift-downslam.webp" width="800" height="450" loading="lazy" alt="">
+      <span class="film-caption"><small>Combat scripting</small><span class="film-title">Uplift and Downslam</span><span class="play" aria-hidden="true">▶</span></span>
+    </button>
+    <button class="film" type="button" data-video="bL8NmBIJKXc" aria-haspopup="dialog" aria-label="Play Gripping">
+      <img src="assets/gripping.webp" width="800" height="450" loading="lazy" alt="">
+      <span class="film-caption"><small>Combat scripting</small><span class="film-title">Gripping</span><span class="play" aria-hidden="true">▶</span></span>
+    </button>
+  </div></div>
+</section>
 <section class="section"><div class="container section-head"><div><div class="kicker">Why clients hire me</div><h2>Built for reliability, not just delivery.</h2></div><p class="lead">I focus on clean structure, maintainability, communication, and long-term stability so your systems stay usable after the commission is complete.</p></div></section>
 <section class="section"><div class="container grid cols-3">
 <div class="card"><h3>Clean Code</h3><p>Organized, readable, documented systems made to be expanded later.</p></div>
@@ -53,4 +68,12 @@
 <div class="card"><h3>Scalable Systems</h3><p>Systems designed for real Roblox games, not fragile one-off scripts.</p></div>
 </div></section>
 </main>
-<footer class="footer"><div class="container">© Spaaz — Professional Roblox Scripter. Built for clean systems, reliable delivery, and serious projects.</div></footer><script src="script.js"></script></body></html>
+<dialog class="video-dialog" aria-labelledby="video-title">
+  <div class="video-heading">
+    <h2 id="video-title"></h2>
+    <form method="dialog"><button class="btn" type="submit" autofocus>Close</button></form>
+  </div>
+  <div class="video-player"></div>
+</dialog>
+
+<footer class="footer"><div class="container">© Spaaz — Professional Roblox Scripter. Built for clean systems, reliable delivery, and serious projects.</div></footer><script src="script.js"></script><script type="module" src="motion.js"></script></body></html>

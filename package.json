@@ -1,0 +1,7 @@
+{
+  "name": "spaaz-portfolio",
+  "private": true,
+  "dependencies": {
+    "animejs": "^5.0.0"
+  }
+}
